@@ -1,0 +1,88 @@
+/*************** Reset *********************/
+* {
+  margin: 1;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+ul {
+  padding: 0;
+  list-style: none;
+  color: black;
+}
+li {
+  background-color: rgb(249, 195, 195);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 15px;
+  width: fit-content;
+}
+body {
+  padding: 0.7rem;
+  margin: 0.5rem;
+  background-color: rgb(251, 242, 228);
+}
+
+h1 {
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(32, 109, 32);
+  text-align: center;
+}
+h2 {
+  color: rgb(166, 28, 28);
+  font-family: "Alfa Slab One", serif;
+  font-weight: 200;
+  font-style: normal;
+  text-align: center;
+  background-color: rgb(249, 195, 195);
+  border-radius: 50px;
+}
+h3 {
+  color: rgb(166, 28, 28);
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+main {
+  background-color: rgb(249, 228, 196);
+  border-radius: 20px;
+}
+p {
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(0, 0, 0);
+}
+dl,
+dd,
+dt {
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(0, 0, 0);
+  background-color: rgb(236, 201, 148);
+  text-align: center;
+}
+dt {
+  font-weight: bolder;
+}
+dd {
+  margin-left: 0; /* fjerner standard indrykning */
+  padding-left: 0; /* hvis der er padding */
+}
+footer {
+  border-radius: 20px;
+  background-color: rgb(249, 195, 195);
+}
